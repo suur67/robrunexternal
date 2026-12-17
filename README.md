@@ -1,3 +1,3 @@
 # robrunexternal
 free open source rob run external
-.exe is in releases and also source cod
+.exe is in releases and also source code
